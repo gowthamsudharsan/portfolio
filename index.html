@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gowtham Sudharsan · Data Analyst</title>
-<meta name="description" content="Data Analyst in Dublin, Ireland. SQL, Python, Tableau and Power BI. Healthcare and banking analytics.">
+<meta name="description" content="Data Analyst in Dublin, Ireland. SQL, Python, Tableau, Power BI and Microsoft Copilot automation. Healthcare and banking analytics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
@@ -108,6 +108,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cob);outline-offset
 .certs{columns:2 300px;column-gap:40px;padding:0;list-style:none;margin:0}
 .certs li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line)}
 .certs small{color:var(--mute);display:block;font-size:13px}
+.subhead{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:28px 0 4px}
 
 /* contact */
 .contact{background:var(--cob);color:var(--cobInk)}
@@ -134,10 +135,10 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
 <main>
 <section class="band hero"><div class="wrap">
   <h1>Gowtham Sudharsan</h1>
-  <p class="role"><span>Data Analyst</span> · SQL, Python, Tableau, Power BI · Dublin, Ireland</p>
+  <p class="role"><span>Data Analyst</span> · SQL, Python, Tableau, Power BI, Copilot · Dublin, Ireland</p>
   <div class="heroGrid">
     <div>
-      <p>I turn messy operational data into reporting that teams actually use. Right now I run the tracking and evaluation for a member-enrolment programme at Vhi Healthcare: weekly Tableau dashboards, a Python scorecard, and the process that keeps three teams reporting on time.</p>
+      <p>I turn messy operational data into reporting that teams actually use. Right now I run the tracking and evaluation for a member-enrolment programme at Vhi Healthcare: weekly Tableau dashboards, a Python scorecard, and the process that keeps three teams reporting on time. I also build Microsoft Copilot agents that take routine work off the team, from everyday tasks to summarising call transcriptions.</p>
       <p>Before that I spent two years in business consulting analytics at HSBC in Bengaluru, where I led a team of four analysts. MSc in Data Analytics from the National College of Ireland.</p>
       <div class="facts">
         <div><b>3</b><small>sectors: banking, healthcare, retail</small></div>
@@ -148,7 +149,6 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
         <a class="btn primary" href="#projects">See projects</a>
         <a class="btn ghost" href="https://github.com/gowthamsudharsan">GitHub</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/gowtham-sudharsan">LinkedIn</a>
-        <a class="btn ghost" href="cv.pdf">CV (PDF)</a>
       </div>
     </div>
 
@@ -171,7 +171,8 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
       <li><strong>Weekly Tableau dashboards</strong> designed around each operational team's questions, refined through several rounds of user feedback.</li>
       <li><strong>Fixed inconsistent reporting</strong> caused by holidays and late submissions: agreed one reporting day per team, a live shared tracker and new SLAs, then documented the process so anyone can cover it.</li>
       <li><strong>Built a Python scorecard</strong> that generates executive, analyst and programme views automatically. The voice-of-customer team asked to adopt it in place of manual entry.</li>
-      <li>Quarterly stage-gate evaluation using claims outcomes such as admissions and procedures. Internship extended from 3 to 6 months on performance.</li>
+      <li><strong>Built Microsoft Copilot agents</strong> to automate everyday tasks and summarise call transcriptions, and use Copilot to draft and review SQL and Python so dashboards and scorecards ship faster. Every AI output is checked before it reaches a report.</li>
+      <li>Quarterly stage-gate evaluation using claims outcomes such as admissions and procedures. Role extended from 3 to 6 months on performance.</li>
     </ul>
   </article>
 
@@ -196,18 +197,17 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
 
 <section class="band" id="projects"><div class="wrap">
   <h2>Projects</h2>
-  <p class="lede">Public, reproducible versions of the problems I solve at work, built on open or synthetic data. Each repo has the data, code, a short write-up and a dashboard link.</p>
+  <p class="lede">Public, reproducible versions of the problems I solve at work, built on open or synthetic data. Each will get its own repo with the data, code, a short write-up and a dashboard link.</p>
   <div class="filters" role="group" aria-label="Filter projects by tool">
     <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="sql">SQL</button><button aria-pressed="false" data-f="python">Python</button><button aria-pressed="false" data-f="tableau">Tableau</button><button aria-pressed="false" data-f="powerbi">Power BI</button><button aria-pressed="false" data-f="excel">Excel</button>
   </div>
   <div class="grid3" id="projGrid">
     <article class="card" data-tools="sql python tableau">
-      <div class="thumb"><img src="images/enrolment-funnel-analytics.png" alt="Dashboard preview" loading="lazy"></div>
+      <div class="thumb"><img src="images/irish-waiting-lists.png" alt="Dashboard preview" loading="lazy"></div>
       <span class="status">In progress</span>
-      <h3>Enrolment funnel analytics</h3>
-      <p class="meta">Healthcare outreach · synthetic data</p>
-      <p>Where do members drop out between first call and enrolment? A funnel model by risk batch and week, with conversion rates and the bottleneck called out.</p>
-      <div class="links"><a href="https://github.com/gowthamsudharsan/enrolment-funnel-analytics">Code</a><a href="https://github.com/gowthamsudharsan/enrolment-funnel-analytics#readme">Read more</a><a href="#">Dashboard</a></div>
+      <h3>Irish hospital waiting lists</h3>
+      <p class="meta">Healthcare · NTPF open data</p>
+      <p>Where is pressure building in Irish hospitals? Waiting-list trends by specialty, hospital and wait band, with the fastest-growing backlogs called out.</p>
       <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Tableau Public</span></div>
     </article>
     <article class="card" data-tools="python">
@@ -216,7 +216,6 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
       <h3>Automated KPI scorecard</h3>
       <p class="meta">Reporting automation</p>
       <p>Drop in a CSV, get an executive one-pager and an analyst detail sheet. Replaces copy-paste reporting with one repeatable script.</p>
-      <div class="links"><a href="https://github.com/gowthamsudharsan/kpi-scorecard-generator">Code</a><a href="https://github.com/gowthamsudharsan/kpi-scorecard-generator#readme">Read more</a></div>
       <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">openpyxl</span></div>
     </article>
     <article class="card" data-tools="python excel">
@@ -225,17 +224,15 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
       <h3>Irish jobs radar</h3>
       <p class="meta">Job market data · Ireland</p>
       <p>Collects analyst job postings, scores them against a profile and outputs a ranked shortlist, plus trends in which tools Irish employers ask for.</p>
-      <div class="links"><a href="https://github.com/gowthamsudharsan/irish-jobs-radar">Code</a><a href="https://github.com/gowthamsudharsan/irish-jobs-radar#readme">Read more</a></div>
       <div class="tags"><span class="tag">Python</span><span class="tag">Web data</span><span class="tag">Excel</span></div>
     </article>
     <article class="card" data-tools="python powerbi">
       <div class="thumb"><img src="images/call-reason-analysis.png" alt="Dashboard preview" loading="lazy"></div>
       <span class="status">In progress</span>
       <h3>Why customers say no</h3>
-      <p class="meta">Text analytics · call reasons</p>
-      <p>Groups free-text "not interested" reasons into themes and tracks them over time, as an NPS-style signal when no survey exists.</p>
-      <div class="links"><a href="https://github.com/gowthamsudharsan/call-reason-analysis">Code</a><a href="https://github.com/gowthamsudharsan/call-reason-analysis#readme">Read more</a></div>
-      <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Power BI</span></div>
+      <p class="meta">AI text analytics · public review data</p>
+      <p>Uses an LLM to tag free-text customer comments into themes, checks its accuracy against a hand-labelled sample, and tracks the themes over time as an NPS-style signal.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">LLM API</span><span class="tag">Power BI</span></div>
     </article>
     <article class="card" data-tools="sql powerbi">
       <div class="thumb"><img src="images/grocery-sales-dashboard.png" alt="Dashboard preview" loading="lazy"></div>
@@ -243,7 +240,6 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
       <h3>Grocery sales dashboard</h3>
       <p class="meta">Retail · public dataset</p>
       <p>Weekly sales, promotion lift and category mix for a grocery chain, built the way a store manager would want to read it.</p>
-      <div class="links"><a href="https://github.com/gowthamsudharsan/grocery-sales-dashboard">Code</a><a href="https://github.com/gowthamsudharsan/grocery-sales-dashboard#readme">Read more</a><a href="#">Dashboard</a></div>
       <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">DAX</span></div>
     </article>
     <article class="card" data-tools="sql python">
@@ -252,7 +248,6 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
       <h3>Bank customer segments</h3>
       <p class="meta">Banking · UCI Bank Marketing data</p>
       <p>Clusters customers by behaviour and profile, then turns each segment into a plain-English targeting recommendation.</p>
-      <div class="links"><a href="https://github.com/gowthamsudharsan/bank-customer-segmentation">Code</a><a href="https://github.com/gowthamsudharsan/bank-customer-segmentation#readme">Read more</a></div>
       <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">scikit-learn</span></div>
     </article>
   </div>
@@ -264,15 +259,21 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
   <div class="skills">
     <div><h3>Query and code</h3><p>SQL (Oracle), Python (pandas, NumPy, matplotlib), Excel (Power Query, pivots, lookups)</p></div>
     <div><h3>BI and dashboards</h3><p>Tableau, Power BI, Qlik Sense</p></div>
+    <div><h3>AI and automation</h3><p>Microsoft Copilot, Copilot agents, AI call-transcription summaries, AI-assisted SQL and Python, prompt design</p></div>
     <div><h3>Data prep and ETL</h3><p>Alteryx, Tableau Prep, ETL pipelines, Azure Databricks fundamentals</p></div>
     <div><h3>Ways of working</h3><p>Stakeholder reporting, SLAs across teams, GDPR-aware access, process documentation</p></div>
   </div>
 
   <h2 style="margin-top:48px">Education and certifications</h2>
-  <ul class="certs" style="margin-top:16px">
+  <h3 class="subhead">Education</h3>
+  <ul class="certs">
     <li>MSc Data Analytics<small>National College of Ireland · 2025</small></li>
     <li>BE Electronics and Communication<small>Undergraduate degree</small></li>
-    <li>Tableau Prep 1<small>Tableau</small></li>
+  </ul>
+  <h3 class="subhead">Certifications</h3>
+  <ul class="certs">
+    <li>Tableau Desktop II<small>Salesforce</small></li>
+    <li>Tableau Prep I<small>Salesforce</small></li>
     <li>AI for Data Analysis<small>Google</small></li>
     <li>Fundamentals of Azure Databricks<small>Packt</small></li>
     <li>Mastering Advanced SQL Queries<small>Coursera</small></li>
@@ -348,5 +349,6 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
   document.getElementById("yr").textContent = now.getFullYear();
 }
 </script>
+<script src="story.js" defer></script>
 </body>
 </html>
