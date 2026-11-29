@@ -1,4 +1,4 @@
-# portfolio
+# Gowtham Sudharsan - Portfolio
 <h1 align="left">Hi, I'm Gowtham</h1>
 Data Analyst in Dublin, Ireland. I build the reporting that operational teams actually open on a Monday morning: SQL to get the data right, Python to automate the boring parts, and Tableau or Power BI to tell the story.
 Currently a Data Analyst at Vhi Healthcare, running tracking and evaluation for a member-enrolment programme (weekly Tableau dashboards, a Python KPI scorecard, cross-team reporting SLAs)
